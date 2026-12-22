@@ -12,4 +12,3 @@ node_modules
 phpunit.xml
 /.phpunit.cache/
 .gitignore
-config.bat
